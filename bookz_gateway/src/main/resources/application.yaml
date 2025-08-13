@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: bookz-gateway
+
+
+
+logging:
+    level:
+      org.springframework.cloud.gateway: DEBUG
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+    register-with-eureka: true       # ? Must be true
+    fetch-registry: true             # ? Must be true
+
+  instance:
+    prefer-ip-address: true
+
+server:
+  port: 8080
+
+
+
+
+
